@@ -35,17 +35,19 @@ Topic: **Mechanical Engineering**
 
 ## Part B: possible future technology
 * Real world simulation
-  * Detail
-  * Detail
-  * Detail
+  * A special room that uses nanobots to create a setting or testing ground.
+  * This can be used to test terrains, environments or conditions.
+  * Instead of going someplace, you can use this room to test any kind of prototype.
+  * Nanobots can simulate almost any kind of surface or texture.
 
 * Gravitational molder
+  * Uses gravity to mold clay, plastic or even metal into a specific shape.
   * Detail
   * Detail
   * Detail
 
 * Augmented reality project viewer
   * Detail
-
-* Idea
+  * Detail
+  * Detail
   * Detail
