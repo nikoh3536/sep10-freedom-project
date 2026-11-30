@@ -42,12 +42,12 @@ Topic: **Mechanical Engineering**
 
 * Gravitational molder
   * Uses gravity to mold clay, plastic or even metal into a specific shape.
-  * Detail
-  * Detail
-  * Detail
+  * This can be better than 3d printing which builds layer by layer, making the prototype a bit inconsistent with the final product.
+  * Can make an almost 1:1 version of the final product making test results more accurate.
+  * Can have extreme attention to detail.
 
 * Augmented reality project viewer
-  * Detail
-  * Detail
-  * Detail
-  * Detail
+  * Makes your project appear in a given space.
+  * Can be useful to visualize the dimensions in real life.
+  * Useful to see the whole thing and any flaws
+  * Applicable to virtually any 3d rendered object.
