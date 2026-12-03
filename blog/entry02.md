@@ -11,6 +11,8 @@ How I found it: I first searched “mechanical engineering” to see where that 
 
 ## How I organized my research
 
+After culminating my research, I realized it was jumbled and too hard to navigate, so I decided to organize it by simplicity / complexity. So, I ended up developing the technologies in three categories: least complex, moderately complex, and most complex. I chose to organize them this easily because I felt it would be  the easiest way to understand these technologies.
+
 ## Engineering Design Process
 
 I am currently on the second stage of the engineering design process. In this stage, I've mainly been researching the different tools mechanical engineers use to test and design products. For the next stage, I will brainstorm possible solutions to help people better understand how important mechanical engineering is to general day to day life.
