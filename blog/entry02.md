@@ -11,7 +11,7 @@ How I found it: I first searched “mechanical engineering” to see where that 
 
 ## How I organized my research
 
-After culminating my research, I realized it was jumbled and too hard to navigate, so I decided to organize it by simplicity / complexity. So, I ended up developing the technologies in three categories: least complex, moderately complex, and most complex. I chose to organize them this easily because I felt it would be  the easiest way to understand these technologies.
+After culminating my research, I realized it was jumbled and too hard to navigate, so I decided to organize it by simplicity / complexity. So, I ended up developing the technologies in three categories: least complex, moderately complex, and most complex. The least complex category includes Wrike and digital force gauges because they are simple to use. The moderately complex category includes SolidWorks and 3D printers because they are more entry level for students and beginners but harder. The most complex category includes Ansys and coordinate measuring machines because they are more advanced and mostly used by professionals. I chose to organize them easily because I felt it would be the easiest way to understand these technologies.
 
 ## Engineering Design Process
 
