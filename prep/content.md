@@ -16,6 +16,7 @@ Topic: **Mechanical Engineering**
   * [Digital force gauge](https://www.sisco.com/images/uploaded/digital-force-gauge-details.jpg)
   * A simple easy to use but convenient tool for measuring tension or compression for any kind of prototype testing.
   * Simple to use and excellent for ensuring reliability for when the prototype is used in real world applications.
+
 * Moderately complex
   * Beginner gadgets/software
   * [Solidworks](https://learnsolidworks.com/wp-content/uploads/solidworks-formula-1-course-600x400-1.jpg)
@@ -24,6 +25,7 @@ Topic: **Mechanical Engineering**
   * [3D printer](https://m.media-amazon.com/images/I/61ZR83H1unL.jpg)
   * Excellent for making, testing, or even visualizing prototypes, very easy to use and not ridiculously expensive.
   * Beginners and pros use a 3D printer all of the time when prototyping, it's not hard to learn and can even be fun.
+
 * Most complex
   * Pros/industry grade.
   * [Ansys](https://ansys.synopsys.com/content/dam/news-center/a-drum-compressor-being-analyzed-with-ansys-mechanical.png)
