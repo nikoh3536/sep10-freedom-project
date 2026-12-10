@@ -41,8 +41,7 @@ Topic: **Mechanical Engineering**
   * This can be used to test terrains, environments or conditions.
   * Instead of going someplace, you can use this room to test any kind of prototype.
   * Nanobots can simulate almost any kind of surface or texture.
- 
-![]((https://chatgpt.com/s/m_6b1b2d9daea48191800538c6d4ae8e11))
+  ![Real world simulation]((https://chatgpt.com/s/m_6b1b2d9daea48191800538c6d4ae8e11))
 
 * Gravitational molder
   * Uses gravity to mold clay, plastic or even metal into a specific shape.
