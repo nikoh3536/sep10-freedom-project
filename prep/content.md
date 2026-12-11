@@ -48,6 +48,7 @@ Topic: **Mechanical Engineering**
   * This can be better than 3d printing which builds layer by layer, making the prototype a bit inconsistent with the final product.
   * Can make an almost 1:1 version of the final product making test results more accurate.
   * Can have extreme attention to detail.
+  [![Gravitational-Molder-Prototype-Lab.png](https://i.postimg.cc/5tMzGfR5/Gravitational-Molder-Prototype-Lab.png)](https://postimg.cc/w103RYH3)
 
 * Augmented reality project viewer
   * Makes your project appear in a given space.
