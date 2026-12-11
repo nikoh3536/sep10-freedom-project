@@ -51,7 +51,8 @@ Topic: **Mechanical Engineering**
   [![Gravitational-Molder-Prototype-Lab.png](https://i.postimg.cc/5tMzGfR5/Gravitational-Molder-Prototype-Lab.png)](https://postimg.cc/w103RYH3)
 
 * Augmented reality project viewer
-  * Makes your project appear in a given space.
+  * Makes your project appear in any given space.
   * Can be useful to visualize the dimensions in real life.
-  * Useful to see the whole thing and any flaws
+  * Useful to see the whole prototype and any flaws.
   * Applicable to virtually any 3d rendered object.
+  [![Augmented-Reality-CNC-Design-Validation.png](https://i.postimg.cc/0jq25N7W/Augmented-Reality-CNC-Design-Validation.png)](https://postimg.cc/DJBKBnjL)
