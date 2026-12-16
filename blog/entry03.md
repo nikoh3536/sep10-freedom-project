@@ -3,7 +3,7 @@
 
 ### Content
 
-Since my last blog, I have worked on the content document where the task (for Part 2) is to think about any future or potential technologies that could be used for your category. Mine is Mechanical Engineering so I had to think up concept ideas for any physical or digital tool Mechanical engineers can use. The hardest part about this process was not actually coming up with ideas, it was that those ideas also had to be new, so if it already existed (as an idea) we couldn't use it.
+Since my last blog, I have worked on the content document where the task (for Part 2) is to think about any future or potential technologies that could be used for your category. Mine is Mechanical Engineering so I had to think up concept ideas for any physical or digital tool Mechanical engineers can use. The hardest part about this process was not actually coming up with ideas, it was that those ideas also had to be new, so if it already existed (as an idea) we couldn't use it. To actually do this, I tried to think from the perspective of an engineer. What do I need? What is the problem with this current solution? I then thought about prototypes and that to test them today is quite inaccurate and expensive. So I decided to come up with three solutions to this ongoing issue, and most of these ideas are too far fected to exist in the near future, they can still exist in the future for next gen engineers.
 
 Text
 
