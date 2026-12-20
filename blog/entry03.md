@@ -28,8 +28,6 @@ I really had to use my problem solving skills with this task, as I had to look a
 
 This step in my project really helped me prepare for the next one and I really do think that this step is probably the most helpful one yet.
 
-Text
-
 [Previous](entry02.md) | [Next](entry04.md)
 
 [Home](../README.md)
