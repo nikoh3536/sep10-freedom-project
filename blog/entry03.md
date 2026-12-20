@@ -7,7 +7,7 @@ Since my last blog, I have worked on the content document where the task (for Pa
 
 ### Engineering Design Process
 
-This part of the engineering design process is mainly consistent of brainstorming possible solutions.
+This part of the engineering design process is mainly consistent with brainstorming possible solutions (the third stage). The goal is to use these ideas to create a concept, and perhaps one day even a working prototype. This step is crucial as it's the benchmark for the next step, which is planning out the most promising solution. 
 
 Text
 
