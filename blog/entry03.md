@@ -3,7 +3,7 @@
 
 ### Content:
 
-Since my last blog, I have worked on the content document where the task (for Part 2) is to think about any future or potential technologies that could be used for your category. Mine is Mechanical Engineering so I had to think up concept ideas for any physical or digital tool Mechanical engineers can use. The hardest part about this process was not actually coming up with ideas, it was that those ideas also had to be new, so if it already existed (as an idea) we couldn't use it. To actually do this, I tried to think from the perspective of an engineer. What do I need? What is the problem with this current solution? I then thought about prototypes and that to test them today is quite inaccurate and expensive. So I decided to come up with three solutions to this ongoing issue. The three technologies are, A Real world simulation (uses nanobots to create a setting or testing ground), Gravitational molder (uses gravity to mold any given material into a specific shape.), Augmented reality project viewer (Makes your project appear in 3d whatever you are) It's also important to note that most of these ideas are too far fetched to exist in the near future, they can still exist in the future for next gen engineers.
+Since my last blog, I have worked on the content document where the task (for Part 2) is to think about any future or potential technologies that could be used for someone's category. Mine is Mechanical Engineering so I had to think up concept ideas for any physical or digital tool Mechanical engineers can use. The hardest part about this process was not actually coming up with ideas, it was that those ideas also had to be new, so if it already existed (as an idea) we couldn't use it. To actually do this, I tried to think from the perspective of an engineer. What do I need? What is the problem with this current solution? I then thought about prototypes and that to test them today is quite inaccurate and expensive. So I decided to come up with three solutions to this ongoing issue. The three technologies are, A Real world simulation (uses nanobots to create a setting or testing ground), Gravitational molder (uses gravity to mold any given material into a specific shape.), Augmented reality project viewer (Makes your project appear in 3d whatever you are) It's also important to note that most of these ideas are too far fetched to exist in the near future, they can still exist in the future for next gen engineers.
 
 ### Sources:
 
@@ -16,7 +16,17 @@ This part of the engineering design process is mainly consistent with brainstorm
 
 ### Skills:
 
+## Creativity:
 
+I strengthened my creative thinking skills by coming up with my three ideas that addressed the ongoing issues with mechanical engineering. This skill will also be useful when I get to planning the most promising solution, and I can strengthen it even more then.
+
+## Problem solving skills:
+
+I really had to use my problem solving skills with this task, as I had to look at the already refined tech that Mechanical engineers are using and think of better solutions. This really got me and I had to try different ways of thinking to come up with some good ideas. I also thought doing this from the perspective of a mechanical engineer opened more doors for me to problem solve if I apply that skill to other tasks.
+
+### Next Steps:
+
+This step in my project really helped me prepare for the next one and I really do think that this step is probably the most helpful one yet.
 
 Text
 
