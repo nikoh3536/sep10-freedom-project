@@ -7,6 +7,8 @@ Since my last blog, I have worked on the content document where the task (for Pa
 
 ### Engineering Design Process
 
+This part of the engineering design process is mainly consistent of brainstorming possible solutions.
+
 Text
 
 [Previous](entry02.md) | [Next](entry04.md)
