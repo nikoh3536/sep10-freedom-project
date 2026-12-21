@@ -8,7 +8,7 @@ Since my last blog, I have worked on the content document where the task (for Pa
 ### Sources:
 
 Although all of these ideas are my own, for inspiration on how to present them, I looked towards the work of students from previous years. [Ethan L](https://ethanl6877.github.io/sep10-freedom-project/) had the interesting idea of the Robot Condiment Spreader, he was extremely descriptive of how it works and he even gave reference images to help paint a clearer picture. I also thought [Kyle L](https://kylel3769.github.io/sep10-freedom-project/)
-had something good going showing a 3D model of his AI powered 3D printer.
+had something good going showing a 3D model of his AI powered 3D printer. These projects inspired me to include more details and more visual representations in my own page so readers could have a better understanding of how they might work.
 
 ### Engineering Design Process:
 
@@ -26,7 +26,8 @@ I really had to use my problem solving skills with this task, as I had to look a
 
 ### Next Steps:
 
-This step in my project really helped me prepare for the next one and I really do think that this step is probably the most helpful one yet.
+This step in my project really helped me prepare for the next one and I really do think that this step is probably the most helpful one yet. My next step is to look back on my three potential technologies and based on whichever one is most useful plan out the concept in more detail.
+
 
 [Previous](entry02.md) | [Next](entry04.md)
 
